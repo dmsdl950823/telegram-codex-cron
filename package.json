@@ -1,0 +1,14 @@
+{
+  "name": "telegram-codex-digest",
+  "private": true,
+  "scripts": {
+    "setup": "python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt",
+    "login": ".venv/bin/python telegram_digest.py --no-state --limit 1",
+    "dialogs": ".venv/bin/python telegram_digest.py --list-dialogs",
+    "fetch": ".venv/bin/python telegram_digest.py",
+    "fetch:talk": ".venv/bin/python telegram_digest.py --profile talk",
+    "fetch:question": ".venv/bin/python telegram_digest.py --profile question",
+    "specs": ".venv/bin/python generate_codex_automations.py",
+    "check": "PYTHONPYCACHEPREFIX=.pycache .venv/bin/python -m py_compile telegram_digest.py generate_codex_automations.py && python3 -m json.tool chats.example.json >/dev/null"
+  }
+}

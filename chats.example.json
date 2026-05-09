@@ -1,0 +1,14 @@
+{
+  "talk": {
+    "chat": "-1000000000000",
+    "name": "Example Chat Name",
+    "state_key": "example-talk",
+    "output": "latest.json"
+  },
+  "question": {
+    "chat": "-1000000000001",
+    "name": "Example Question Room",
+    "state_key": "example-question",
+    "output": "question-latest.json"
+  }
+}
